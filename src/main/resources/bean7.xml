@@ -8,10 +8,7 @@
 
     <!-- your beans go here -->
 
-    <bean id="patient1" class="springUsingXML.Example7.patient">
-
-
-    </bean>
+    <bean id="patient1" class="springUsingXML.Example7.patient"> </bean>
 
     <bean id="patient2" class="springUsingXML.Example7.patient">
 
