@@ -5,12 +5,12 @@ public class Student {
     private String name;
     private Course course;
 
-    public Student(){
+    public Student() {
         System.out.println(" Student Object Created ");
     }
 
-    public void setName(String name){
-        this.name=name;
+    public void setName(String name) {
+        this.name = name;
     }
 
     public void setCourse(Course course) {

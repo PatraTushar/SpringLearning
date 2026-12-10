@@ -35,3 +35,13 @@ public class MainApp {
 //Stores both objects in container (Spring Bean Factory)
 //You request car → Spring returns ready-made object
 
+
+
+// // When Spring creates the Bus object,
+//// it automatically calls setEngine() to inject the Engine object, as specified in your XML configuration.
+//
+//
+//// In your Spring XML example:
+////- Setter (setEngine()): Called automatically by Spring because you configured setter injection using <property>.
+////- Getter (getEngine()): Not called automatically.
+

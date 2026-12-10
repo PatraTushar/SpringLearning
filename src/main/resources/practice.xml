@@ -6,21 +6,6 @@
        http://www.springframework.org/schema/beans
        http://www.springframework.org/schema/beans/spring-beans.xsd">
 
-    <bean id="c1" class="springUsingXML.Practice.EMPLOYEE"> </bean>
-    <bean id="c2" class="springUsingXML.Practice.EMPLOYEE">
-
-        <constructor-arg value="mohan"> </constructor-arg>
-        <constructor-arg value="30000"> </constructor-arg>
-    </bean>
-    <bean id="c3" class="springUsingXML.Practice.EMPLOYEE">
-        <constructor-arg value="901"></constructor-arg>
-        <constructor-arg value="shweta"></constructor-arg>
-        <constructor-arg value="100000"></constructor-arg>
-    </bean>
-
-
-
-
 
 
 
