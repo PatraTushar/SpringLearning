@@ -1,0 +1,16 @@
+package Example;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+public class MainApp {
+
+    public static void main(String[] args) {
+
+        ApplicationContext container = new AnnotationConfigApplicationContext(ConfigApp.class);
+
+        Student s = (Student) container.getBean("b1");
+        s.info();
+
+    }
+}

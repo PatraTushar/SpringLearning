@@ -7,6 +7,22 @@
        http://www.springframework.org/schema/beans/spring-beans.xsd">
 
 
+    <bean id="e1" class="springUsingXML.Practice.Employee">
+
+        <property name="name" value="rahul"> </property>
+
+        <property name="company" value="Deloitte"> </property>
+
+    </bean>
+
+
+    <bean id="s1" class="springUsingXML.Practice.Student">
+
+        <property name="name" value="sneha"> </property>
+        <property name="marks" value="78.3"> </property>
+        <property name="employee" ref="e1"> </property>
+    </bean>
+
 
 
 </beans>
